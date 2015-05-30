@@ -10,11 +10,17 @@ A server that you run in your house (local network) that proxies local IoT devic
 - Serve user configured static files (e.g admin panel)
 - Authentication!!!
  
-# Bastet.link
+# Bastet.link (pantheon)
+internet accessible central server to proxy to Bastet proxy to enable access to your bastet installation from anywhere with an internet connection.
+- Federated login, users from one bastet instance can authenticate with another instance and share data.
+  - bastet instances can be linked to other bastet instances
+  - users from one instance can get information about stuff from another **paired** instance  (if permissions allow)
 
 # Bastet.house
 A url you can request to (try and) get the local bastet instance on the network
 
-# App
+# Bastet.haus
+**todo(get)**
 
-# 
+# App
+Our own implementation of a cross platform user interface that uses the bastet* API
